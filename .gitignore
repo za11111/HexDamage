@@ -1,0 +1,20 @@
+# 本机的队员和倍率，保存时产生的临时文件
+/倍率设置.json
+/倍率设置.json.*.tmp
+
+# 对局导出和本地客户端信息
+*.csv
+伤害统计*.json
+lockfile
+*.log
+
+# Python 与本地开发环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+*.zip
